@@ -1,16 +1,22 @@
-# order_stream
 
-A new Flutter project.
+# Order Stream 🍜
 
-## Getting Started
+A real-time restaurant order management system built with **Flutter** and **Supabase**. This project follows the **MVVM (Model-View-ViewModel)** architecture to ensure a scalable and maintainable codebase.
 
-This project is a starting point for a Flutter application.
+## 🚀 Key Features
+* **Real-time Order Tracking**: Waiters receive instant notifications when customers place orders.
+* **Staff Approval Pipeline**: Secure Row Level Security (RLS) ensures only authenticated staff can approve or modify orders.
+* **Live Inventory Management**: Synchronized stock levels that update as orders are processed.
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Tech Stack
+* **Frontend**: Flutter (Provider for State Management).
+* **Backend**: Supabase (PostgreSQL, Auth, and Realtime).
+* **Architecture**: MVVM.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📁 Project Structure
+```text
+lib/
+├── models/         # Data blueprints
+├── services/       # Supabase & API logic
+├── viewmodels/     # Business & State logic
+└── views/          # Flutter UI widgets
